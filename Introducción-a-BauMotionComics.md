@@ -20,11 +20,15 @@ El formulario principal de la aplicación muestra en la lista izquierda todos lo
 
 Una vez seleccionado un directorio con presentaciones, se mostrará en la lista de la izquierda una serie de imágenes con las diferentes presentaciones:
 
+![Lista de presentaciones](http://ant2e6.webs-interesantes.es/Aplicaciones/BauMotionComics/Introduccion/Lista-de-presentaciones.jpg)
+
 ## Lista de presentaciones
 
 Pulsando dos veces sobre cualquiera de ellas, se abrirá la presentación en la sección principal de la aplicación:
 
+![Presentación](http://ant2e6.webs-interesantes.es/Aplicaciones/BauMotionComics/Introduccion/Abrir-presentacion.jpg)
 ## Mostrar una presentación
+
 
 Una vez abierta una presentación, con la barra de herramientas de la parte superior derecha podemos pasar a la siguiente animación o página así como a la página anterior. El botón Ejecutar automáticamente ejecuta las acciones una por una hasta el final.
 
@@ -33,11 +37,15 @@ Podemos crear nuestras presentaciones o cómics en movimiento pulsando los boton
 
 Si pulsamos el botón Editar cómic se nos abrirá la ventana de edición de presentaciones:
 
-## Editar presentación
+![Edición de presentaciones](http://ant2e6.webs-interesantes.es/Aplicaciones/BauMotionComics/Introduccion/Editar-presentacion.jpg)
+
+### Editar presentación
 
 En esta ventana, en la parte izquierda aparecen los diferentes archivos que componen nuestra presentación. En este caso, bajo el directorio Images se encuentran los archivos de imagen. Los archivos con extensión cml y xml contienen las instrucciones para la presentación de las animaciones.
 
 Para editar uno de estos archivos simplemente debemos pulsar dos veces sobre ellos:
+
+![Edición de un archivo de presentación](http://ant2e6.webs-interesantes.es/Aplicaciones/BauMotionComics/Introduccion/Archivo-de-presentacion.jpg)
 
 ## Archivo de presentación
 
